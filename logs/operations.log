@@ -1,0 +1,81 @@
+2026-05-06 14:39:49 | xeno | INSERT | 1 registros
+2026-05-06 14:41:39 | xeno | INSERT | 2 registros
+2026-05-06 16:26:57 | occurrence.txt | DELETE | 1 registros
+2026-05-06 16:30:56 | occurrence.txt | DELETE | 1 registros
+2026-05-06 16:32:36 | Occurrence.txt | DELETE | 2 registros
+2026-05-06 16:34:05 | occurrence.txt | DELETE | 1 registros
+2026-05-06 16:34:07 | Occurrence.txt | DELETE | 2 registros
+2026-05-06 16:34:07 | occurrence.txt | DELETE | 2370 registros
+2026-05-06 16:34:08 | Occurrence.txt | DELETE | 2422 registros
+2026-05-06 16:39:12 | IADIZA | INSERT | 3 registros
+2026-05-06 16:39:12 | IADIZA | INSERT | 0 registros | ERROR
+2026-05-06 16:45:03 | xeno | INSERT | 1 registros
+2026-05-06 17:16:42 | IADIZA | INSERT | 3 registros
+2026-05-06 17:16:42 | IADIZA | INSERT | 0 registros | ERROR
+2026-05-06 17:17:09 | xeno | INSERT | 1 registros
+2026-05-06 17:17:41 | IADIZA | INSERT | 3 registros
+2026-05-06 17:17:41 | IADIZA | INSERT | 0 registros | ERROR
+2026-05-06 17:18:01 | xeno | INSERT | 1 registros
+2026-05-06 17:18:02 | IADIZA | UPDATE | 1 registros
+2026-05-06 17:18:03 | IADIZA | UPDATE | 1 registros
+2026-05-06 17:20:36 | iadiza | UPDATE | 1 registros
+2026-05-06 17:20:55 | IADIZA | UPDATE | 1 registros
+2026-05-06 17:21:48 | occurrence.txt | DELETE | 0 registros | ERROR
+2026-05-06 17:22:28 | iadiza | UPDATE | 0 registros | ERROR
+2026-05-06 17:22:55 | IADIZA | INSERT | 3 registros
+2026-05-06 17:22:55 | IADIZA | INSERT | 0 registros | ERROR
+2026-05-06 17:23:26 | xeno | INSERT | 1 registros
+2026-05-06 17:23:27 | iadiza | UPDATE | 1 registros
+2026-05-06 17:23:27 | IADIZA | UPDATE | 1 registros
+2026-05-06 17:23:28 | occurrence.txt | DELETE | 0 registros | ERROR
+2026-05-06 17:23:28 | iadiza | UPDATE | 0 registros | ERROR
+2026-05-06 18:07:08 | xeno | INSERT | 1 registros
+2026-05-06 18:07:52 | xeno | INSERT | 1 registros
+2026-05-06 18:10:14 | occurrence.txt | DELETE | 1 registros
+2026-05-06 18:10:16 | Occurrence.txt | DELETE | 2 registros
+2026-05-06 18:10:17 | occurrence.txt | DELETE | 2370 registros
+2026-05-06 18:10:18 | Occurrence.txt | DELETE | 2422 registros
+2026-05-06 18:10:51 | IADIZA | INSERT | 3 registros
+2026-05-06 18:10:51 | IADIZA | INSERT | 0 registros | ERROR
+2026-05-06 18:11:20 | xeno | INSERT | 1 registros
+2026-05-06 18:11:22 | iadiza | UPDATE | 1 registros
+2026-05-06 18:11:23 | IADIZA | UPDATE | 1 registros
+2026-05-06 18:11:23 | occurrence.txt | DELETE | 0 registros | ERROR
+2026-05-06 18:11:24 | iadiza | UPDATE | 0 registros | ERROR
+2026-05-26 17:11:50 | IADIZA | INSERT | 1 registros
+2026-05-27 18:33:02 | occurrence.txt | DELETE | 1 registros
+2026-05-27 19:08:47 | occurrence.txt | DELETE | 1 registros
+2026-05-27 19:52:26 | occurrence.txt | DELETE | 1 registros
+2026-05-27 20:09:50 | occurrence.txt | DELETE | 1 registros
+2026-05-27 20:10:03 | occurrence.txt | DELETE | 1 registros
+2026-05-27 20:10:59 | occurrence.txt | DELETE | 1 registros
+2026-05-27 20:20:04 | occurrence.txt | DELETE | 1 registros
+2026-05-27 20:20:05 | Occurrence.txt | DELETE | 2 registros
+2026-05-27 20:20:14 | occurrence.txt | DELETE | 2359 registros
+2026-05-27 20:20:24 | occurrence.txt | DELETE | 1 registros
+2026-05-27 20:20:24 | Occurrence.txt | DELETE | 2 registros
+2026-05-27 20:20:29 | occurrence.txt | DELETE | 0 registros | ERROR
+2026-05-27 20:20:34 | Occurrence.txt | DELETE | 13471 registros
+2026-05-27 20:20:45 | occurrence.txt | DELETE | 0 registros | ERROR
+2026-05-27 20:21:07 | occurrence.txt | DELETE | 1 registros
+2026-05-27 20:21:57 | observations.csv | DELETE | 1 registros
+2026-05-27 20:21:58 | Occurrence.txt | DELETE | 2 registros
+2026-05-27 20:22:03 | occurrence.txt | DELETE | 2359 registros
+2026-05-27 20:22:22 | observations.csv | DELETE | 1229609 registros
+2026-05-27 20:22:28 | Occurrence.txt | DELETE | 13471 registros
+2026-05-27 20:22:36 | occurrence.txt | DELETE | 0 registros | ERROR
+2026-05-27 20:23:22 | observations.csv | DELETE | 0 registros | ERROR
+2026-05-27 20:23:30 | Occurrence.txt | DELETE | 0 registros | ERROR
+2026-05-27 20:23:30 | occurrence.txt | DELETE | 2370 registros
+2026-05-27 20:24:09 | occurrence.txt | DELETE | 1 registros
+2026-05-27 20:24:50 | observations.csv | DELETE | 1 registros
+2026-05-27 20:24:50 | Occurrence.txt | DELETE | 2 registros
+2026-05-27 20:24:55 | occurrence.txt | DELETE | 2359 registros
+2026-05-27 20:25:14 | observations.csv | DELETE | 1229609 registros
+2026-05-27 20:25:20 | Occurrence.txt | DELETE | 13471 registros
+2026-05-27 20:25:26 | occurrence.txt | DELETE | 0 registros | ERROR
+2026-05-27 20:26:13 | observations.csv | DELETE | 0 registros | ERROR
+2026-05-27 20:26:22 | Occurrence.txt | DELETE | 0 registros | ERROR
+2026-05-27 20:26:22 | occurrence.txt | DELETE | 0 registros | ERROR
+2026-05-27 20:27:06 | observations.csv | DELETE | 2 registros
+2026-05-27 20:27:09 | Occurrence.txt | DELETE | 6 registros
